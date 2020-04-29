@@ -11,6 +11,7 @@
 | 9 | elementwise_add | 是 |
 | 10 | elementwise_mul | 是 |
 | 11 | embedding | 是 |
+| | exp | 是 | 是
 | 12 | expand | 是 | 是 
 | 13 | fc | 是 | 是 
 | 14 | fill_constant | 是 | 是
