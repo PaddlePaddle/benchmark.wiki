@@ -7,6 +7,7 @@
 | 5 | concat | 是 | 是 |
 | 6 | conv2d | 是 | 是 | 部分参数对齐 |
 | 7 | conv2d_transpose | 
+| | cumsum | 是 | 是 | 调整了atol
 | 8 | dropout | 否 | | API本身具有随机性 |
 | 9 | elementwise_add | 是 |
 | 10 | elementwise_mul | 是 |
